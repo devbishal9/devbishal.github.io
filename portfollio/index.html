@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bishal Pangeni — Portfolio OS</title>
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<div id="icons">
+  <div class="dicon" onclick="openWin('home')"><div class="ic">🏠</div><span>Home</span></div>
+  <div class="dicon" onclick="openWin('about')"><div class="ic">📁</div><span>About Me</span></div>
+  <div class="dicon" onclick="openWin('projects')"><div class="ic">💻</div><span>My Projects</span></div>
+ <div class="dicon" onclick="openWin('skills')">
+    <div class="ic">
+        <img src="./assests/image/icon/icon.png" alt="Skills">
+    </div>
+    <span>Skills</span>
+</div>
+  <div class="dicon" onclick="openWin('gallery')"><div class="ic">🖼️</div><span>Gallery</span></div>
+  <div class="dicon" onclick="openWin('contact')"><div class="ic">✉️</div><span>Contact</span></div>
+  <div class="dicon" onclick="openWin('edu')"><div class="ic">🎓</div><span>Education</span></div>
+</div>
+
+<div id="center">
+  <div id="mono">BP</div>
+  <h1>BISHAL PANGENI</h1>
+  <div class="divider"></div>
+  <div class="sub">DEVELOPER</div>
+  <div class="motto">“Code • Design • Innovate”</div>
+</div>
+
+<!-- HOME -->
+<div class="win" id="w-home" style="left:130px;top:60px;width:460px;display:none">
+  <div class="tbar"><span>📁</span><span class="t">This PC</span>
+    <button class="tbtn" onclick="minWin('home')">—</button><button class="tbtn" onclick="maxWin('home')">▢</button><button class="tbtn" onclick="closeWin('home')">✕</button></div>
+  <div class="wbody">
+    <div class="fgrid">
+      <div class="fitem" onclick="openWin('about')"><div class="ic">👤</div><span>About Me</span></div>
+      <div class="fitem" onclick="openWin('projects')"><div class="ic">💾</div><span>My Projects</span></div>
+      <div class="fitem" onclick="openWin('skills')"><div class="ic">⭐</div><span>Skills</span></div>
+      <div class="fitem" onclick="openWin('gallery')"><div class="ic">🖼️</div><span>Gallery</span></div>
+      <div class="fitem" onclick="openWin('edu')"><div class="ic">🎓</div><span>Education</span></div>
+      <div class="fitem" onclick="openWin('contact')"><div class="ic">✉️</div><span>Contact</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<div class="win" id="w-about" style="right:40px;top:60px;width:430px;display:none">
+  <div class="tbar"><span>📁</span><span class="t">About Me</span>
+    <button class="tbtn" onclick="minWin('about')">—</button><button class="tbtn" onclick="maxWin('about')">▢</button><button class="tbtn" onclick="closeWin('about')">✕</button></div>
+  <div class="wbody about">
+    <div class="avatar">BP</div>
+    <div>
+      <h2>Bishal Pangeni</h2>
+      <div class="role">Developer</div>
+      <p>I'm an IT student and aspiring Web Developer &amp; UI/UX Designer with a passion for creating clean, modern, and user-friendly digital experiences. I enjoy turning creative ideas into meaningful designs and exploring new technologies to grow my skills.</p>
+      <div class="meta">
+        <div>🎓 IT Student</div>
+        <div>💼 Web Developer &amp; UI/UX Designer</div>
+        <div>❤️ Dream Big, Code Bigger</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SKILLS -->
+<div class="win" id="w-skills" style="left:150px;bottom:80px;width:470px;display:none">
+  <div class="tbar"><span>⭐</span><span class="t">Skills</span>
+    <button class="tbtn" onclick="minWin('skills')">—</button><button class="tbtn" onclick="maxWin('skills')">▢</button><button class="tbtn" onclick="closeWin('skills')">✕</button></div>
+  <div class="wbody" style="display:flex;gap:18px">
+    <div style="text-align:center">
+      <div class="ring" style="--p:88"><b>88%</b></div>
+      <div style="font-size:11.5px;color:var(--muted);margin-top:6px">Overall Skills</div>
+    </div>
+    <div style="flex:1">
+      <div class="skillrow"><span class="n">HTML</span><div class="bar"><i data-w="95"></i></div><span class="pct">95%</span></div>
+      <div class="skillrow"><span class="n">CSS</span><div class="bar"><i data-w="90"></i></div><span class="pct">90%</span></div>
+      <div class="skillrow"><span class="n">Python</span><div class="bar"><i data-w="80"></i></div><span class="pct">80%</span></div>
+      <div class="skillrow"><span class="n">UI Design</span><div class="bar"><i data-w="90"></i></div><span class="pct">90%</span></div>
+      <div class="skillrow"><span class="n">UX Design</span><div class="bar"><i data-w="85"></i></div><span class="pct">85%</span></div>
+      <div class="skillrow"><span class="n">Git / GitHub</span><div class="bar"><i data-w="85"></i></div><span class="pct">85%</span></div>
+      <div class="skillrow"><span class="n">C</span><div class="bar"><i data-w="75"></i></div><span class="pct">75%</span></div>
+      <div class="skillrow"><span class="n">C++</span><div class="bar"><i data-w="75"></i></div><span class="pct">75%</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- TERMINAL -->
+<div class="win" id="w-term" style="right:50px;bottom:80px;width:440px;height:250px;display:none">
+  <div class="tbar">
+    <img src="./assests/image/icon/Glossy Terminal Command Icon.png" alt="Terminal" class="tbar-icon">
+    <span class="t">Terminal</span>
+
+    <button class="tbtn" onclick="minWin('term')">—</button>
+    <button class="tbtn" onclick="maxWin('term')">▢</button>
+    <button class="tbtn" onclick="closeWin('term')">✕</button>
+</div>
+  <div class="term" id="term">
+    <div><span class="g">bishal@portfolio:~$</span> help</div>
+    <div>Available commands:</div>
+    <div>&nbsp;&gt; about&nbsp;&nbsp;&nbsp;- Learn about me</div>
+    <div>&nbsp;&gt; skills&nbsp;&nbsp;&nbsp;- Check my skills</div>
+    <div>&nbsp;&gt; projects - View my projects</div>
+    <div>&nbsp;&gt; education - My education</div>
+    <div>&nbsp;&gt; contact&nbsp;- Get in touch</div>
+    <div>&nbsp;&gt; date&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Current date &amp; time</div>
+    <div>&nbsp;&gt; echo&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Print text</div>
+    <div>&nbsp;&gt; clear&nbsp;&nbsp;&nbsp;- Clear terminal</div>
+    <div id="tout"></div>
+    <div><span class="g">bishal@portfolio:~$</span> <input id="tin" autocomplete="off"></div>
+  </div>
+</div>
+
+<!-- PROJECTS -->
+<div class="win" id="w-projects" style="left:30%;top:120px;width:420px;display:none">
+  <div class="tbar"><span>💾</span><span class="t">My Projects</span>
+    <button class="tbtn" onclick="minWin('projects')">—</button><button class="tbtn" onclick="maxWin('projects')">▢</button><button class="tbtn" onclick="closeWin('projects')">✕</button></div>
+  <div class="wbody">
+    <div class="proj"><b>Portfolio OS</b><p>This desktop-style portfolio — built with HTML, CSS &amp; JavaScript.</p></div>
+    <div class="proj"><b>UI/UX Case Studies</b><p>Clean, modern interface designs focused on user-friendly experiences.</p></div>
+    <div class="proj"><b>Python Tools</b><p>Small utilities and scripts exploring automation and problem-solving.</p></div>
+    <div class="proj"><b>C / C++ Programs</b><p>Foundational programming projects — algorithms and data structures.</p></div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<div class="win" id="w-contact" style="left:35%;top:200px;width:360px;display:none">
+  <div class="tbar"><span>✉️</span><span class="t">Contact</span>
+    <button class="tbtn" onclick="minWin('contact')">—</button><button class="tbtn" onclick="maxWin('contact')">▢</button><button class="tbtn" onclick="closeWin('contact')">✕</button></div>
+  <div class="wbody">
+    <p>Let's build something together.</p>
+    <div class="meta" style="border:none;padding-top:8px">
+      <div>✉️ your@email.com</div>
+      <div>🐙 github.com/yourusername</div>
+      <div>💼 linkedin.com/in/yourprofile</div>
+    </div>
+  </div>
+</div>
+
+<!-- GALLERY -->
+<div class="win" id="w-gallery" style="left:32%;top:150px;width:400px;display:none">
+  <div class="tbar"><span>🖼️</span><span class="t">Gallery</span>
+    <button class="tbtn" onclick="minWin('gallery')">—</button><button class="tbtn" onclick="maxWin('gallery')">▢</button><button class="tbtn" onclick="closeWin('gallery')">✕</button></div>
+  <div class="wbody" style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+    <div style="height:110px;border-radius:8px;background:linear-gradient(140deg,#6a1a1a,#2a0808);border:1px solid var(--line)"></div>
+    <div style="height:110px;border-radius:8px;background:linear-gradient(140deg,#4a1010,#1a0404);border:1px solid var(--line)"></div>
+    <div style="height:110px;border-radius:8px;background:linear-gradient(140deg,#5a1414,#200606);border:1px solid var(--line)"></div>
+    <div style="height:110px;border-radius:8px;background:linear-gradient(140deg,#701c1c,#2a0808);border:1px solid var(--line)"></div>
+  </div>
+</div>
+
+<!-- EDUCATION -->
+<div class="win" id="w-edu" style="left:38%;top:170px;width:360px;display:none">
+  <div class="tbar"><span>🎓</span><span class="t">Education</span>
+    <button class="tbtn" onclick="minWin('edu')">—</button><button class="tbtn" onclick="closeWin('edu')">✕</button></div>
+  <div class="wbody">
+    <div class="proj"><b>IT Student</b><p>Studying Information Technology — web development, programming and design.</p></div>
+    <div class="proj"><b>Self-taught</b><p>UI/UX design, Git &amp; GitHub, C/C++ and Python through projects and practice.</p></div>
+  </div>
+</div>
+
+<div id="startmenu">
+  <div class="sm-h">Start</div>
+  <div class="sm-i" onclick="openWin('home');toggleStart()"><span class="ic">📁</span>File Manager</div>
+  <div class="sm-i" onclick="openWin('term');toggleStart()">
+    <span class="ic">
+        <img src="./assests/image/icon/Glossy Terminal Command Icon.png" alt="Terminal">
+    </span>
+    Terminal
+</div>
+  <div class="sm-i" onclick="openWin('contact');toggleStart()"><span class="ic">💬</span>Contact</div>
+  <div class="sm-i" onclick="openWin('about');toggleStart()"><span class="ic">👤</span>About Me</div>
+  <div class="sm-i" onclick="openWin('skills');toggleStart()"><span class="ic">⭐</span>Skills</div>
+</div>
+
+<div id="taskbar">
+  <div id="tb-left"><span class="w-ic">⛅</span><span>26°C<br>Partly Cloudy</span></div>
+  <div id="dock">
+    <button id="start" onclick="toggleStart()">⊞</button>
+    <span class="dock-sep"></span>
+    <button class="tb-ic" title="File Manager" onclick="openWin('home')">📁</button>
+    <button class="tb-ic" title="WhatsApp"
+    onclick="window.open('https://wa.me/9766262103','_blank')">
+    <img src="./assests/image/icon/whatsapp.png" alt="WhatsApp">
+</button>
+    <button class="tb-ic" title="Instagram" onclick="window.open('https://instagram.com/yourusername','_blank')">📸</button>
+    <span class="dock-sep"></span>
+<button class="tb-ic" title="Terminal" onclick="openWin('term')">
+    <img src="./assests/image/icon/Glossy Terminal Command Icon.png" alt="Terminal">
+</button>
+  </div>
+  <div id="tb-right"><div id="clock"></div></div>
+</div>
+
+<script src="./js/default.js"></script>
+</body>
+</html>
